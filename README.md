@@ -1,6 +1,6 @@
-# Monte Carlo π (Qt, no QtCharts)
+# Monte Carlo π Estimator
 
-A tiny Qt/Widgets demo that estimates π by sampling random points in the unit square and counting how many fall inside the circle. The image updates as each point is drawn.
+A demo that estimates π by sampling random points in the unit square and counting how many fall inside the circle. The image updates as each point is drawn.
 
 ![alt text](image.png)
 
